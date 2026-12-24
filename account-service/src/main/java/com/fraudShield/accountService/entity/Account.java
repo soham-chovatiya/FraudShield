@@ -2,6 +2,7 @@ package com.fraudShield.accountService.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
+import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import org.apache.kafka.shaded.com.google.protobuf.DescriptorProtos;
@@ -16,6 +17,7 @@ import java.time.LocalDateTime;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
+// @Builder  //@Builder એ Lombok annotation છે, જેનો ઉપયોગ object બનાવવાની સરળ રીત આપવા માટે થાય છે. તેને Builder Pattern કહે છે.
 
 public class Account {
 
