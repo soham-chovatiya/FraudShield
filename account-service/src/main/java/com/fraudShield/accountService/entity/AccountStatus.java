@@ -1,6 +1,6 @@
 package com.fraudShield.accountService.entity;
 
-// ACCOUNT LIE CYCLE STATUS
+// ACCOUNT LIFECYCLE STATUS
 public enum AccountStatus {
     ACTIVE,
     BLOCKED,
